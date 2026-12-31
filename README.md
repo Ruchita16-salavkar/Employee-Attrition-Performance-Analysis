@@ -36,7 +36,7 @@ The project uses four datasets:
 - Power BI Dashboard
 
 ## Project Links
-- **Google Colab Notebook:** [Open Notebook](:https://colab.research.google.com/drive/1cAEBhlaUi5RN_EN-0PLB6Cidnf4Vp0I7?usp=sharing)
+- **Google Colab Notebook:** [Open Notebook](https://colab.research.google.com/drive/1cAEBhlaUi5RN_EN-0PLB6Cidnf4Vp0I7?usp=sharing)
 - **Application Execution Video:** [Add Google Drive video link](https://drive.google.com/drive/folders/1i164aFwWZ07BP2KjftxuljY9YRYsj_pa?usp=sharing)
 - **Complete Project ZIP:** [Add Google Drive ZIP link](https://drive.google.com/drive/folders/1PcAD__eqURrsDi4pz3cGP-AWqcK7pAWQ?usp=sharing)
 
